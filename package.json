@@ -1,0 +1,1 @@
+{"dependencies":{"firebase":"^12.3.0"},"devDependencies":{"typescript":"^5.9.2","vite":"^7.1.7","vitest":"^3.2.4"},"name":"bu-recall","private":true,"scripts":{"build":"tsc --noEmit && vite build","dev":"vite --host 0.0.0.0","preview":"vite preview --host 0.0.0.0","test":"vitest run"},"type":"module","version":"0.1.0"}
